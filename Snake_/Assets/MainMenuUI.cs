@@ -13,13 +13,17 @@ public class MainMenuUI : MonoBehaviour
 
     private void Start()
     {
+        Debug.Log("niveauDeverrouille (PlayerPrefs) = " + PlayerPrefs.GetInt("niveauDeverrouille", 1));
+
+       
+
         // Récupère le niveau maximum débloqué (1 par défaut)
         int niveauDeverrouille = PlayerPrefs.GetInt("niveauDeverrouille", 1);
 
         // Active ou désactive les boutons selon la progression
         if (level1Button != null) level1Button.interactable = true;
         if (level2Button != null) level2Button.interactable = (niveauDeverrouille >= 2);
-        if (level3Button != null) level3Button.interactable = (niveauDeverrouille >= 3);
+        if (level3Button != null) level3Button.interactable = (niveauDeverrouille >= 3);    
     }
 
 
@@ -48,6 +52,13 @@ public class MainMenuUI : MonoBehaviour
     public void NextLevel()
 
     {
+
+        if (DataLevel.currentLevel >= 3) // dernier niveau atteint
+        {
+            SceneManager.LoadScene("Main Menu"); // retourne au menu
+            return;
+        }
+
         DataLevel.currentLevel++;
         SceneManager.LoadScene("Game");
     }

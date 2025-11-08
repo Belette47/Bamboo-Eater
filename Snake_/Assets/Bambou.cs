@@ -3,7 +3,7 @@ using UnityEngine;
 public class Bambou : MonoBehaviour
 {
     public Collider2D zoneSpawn; // Zone où le bambou peut spawn (un grand collider)
-    public LayerMask wallLayer;  // Pour éviter de spawn dans un mur
+    public LayerMask obstacleLayer;  // Pour éviter de spawn dans un mur
 
     void Start()
     {
@@ -12,29 +12,19 @@ public class Bambou : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)  //Quand le snake touche le bambou il y a un choc
     {
-        if (other.CompareTag("Snake"))
+        if (other.CompareTag("Snake") || other.CompareTag("Wall") || other.CompareTag("Graine") || other.GetComponent<SnakeCorps>())
         {
             Respawn();
         }
-
-        // Si c'est un mur qui bouge (objet avec MovingWalls)
-        if (other.CompareTag("Wall"))
-        {
-            Respawn();
-        }   
-
-        if (other.GetComponent<SnakeCorps>())
-        {
-            Respawn();
-        }   
     }
 
     public void Respawn()
     {
         Bounds bounds = zoneSpawn.bounds;
         Vector2 newPos;
-        int maxTries = 300;
+        int maxTries = 500;
         int attempts = 0;
+        float checkSize = 1f;
 
         do
         {
@@ -45,7 +35,7 @@ public class Bambou : MonoBehaviour
             attempts++;
 
             // On recommence si la position tombe sur un mur
-        } while (Physics2D.OverlapBox(newPos, Vector2.one * 0.8f, 0f, wallLayer) && attempts < maxTries);
+        } while (Physics2D.OverlapBox(newPos, Vector2.one * checkSize, 0f, obstacleLayer) && attempts < maxTries);
 
         
 

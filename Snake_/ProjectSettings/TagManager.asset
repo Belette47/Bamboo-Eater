@@ -8,6 +8,7 @@ TagManager:
   - Snake
   - Bambou
   - Snake Corps
+  - Graine
   layers:
   - Default
   - TransparentFX

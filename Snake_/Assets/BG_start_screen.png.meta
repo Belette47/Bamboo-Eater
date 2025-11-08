@@ -103,10 +103,10 @@ TextureImporter:
       name: BG_start_screen_0
       rect:
         serializedVersion: 2
-        x: 6
+        x: 0
         y: 0
-        width: 1784
-        height: 1276
+        width: 1790
+        height: 1266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

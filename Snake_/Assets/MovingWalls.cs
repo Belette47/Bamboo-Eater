@@ -67,10 +67,10 @@ public class MovingWalls : MonoBehaviour
         rightWall.position += Vector3.right * expandAmount;
 
         // Bloquer les murs à une coordonnée fixe
-        topWall.position = new Vector3(topWall.position.x, Mathf.Min(topWall.position.y, 22.5f), topWall.position.z);
-        bottomWall.position = new Vector3(bottomWall.position.x, Mathf.Max(bottomWall.position.y, -21.1f), bottomWall.position.z);
-        leftWall.position = new Vector3(Mathf.Max(leftWall.position.x, -34f), leftWall.position.y, leftWall.position.z);
-        rightWall.position = new Vector3(Mathf.Min(rightWall.position.x, 33.3f), rightWall.position.y, rightWall.position.z);
+        topWall.position = new Vector3(topWall.position.x, Mathf.Min(topWall.position.y, 15.8f), topWall.position.z);
+        bottomWall.position = new Vector3(bottomWall.position.x, Mathf.Max(bottomWall.position.y, -15.8f), bottomWall.position.z);
+        leftWall.position = new Vector3(Mathf.Max(leftWall.position.x, -23.7f), leftWall.position.y, leftWall.position.z);
+        rightWall.position = new Vector3(Mathf.Min(rightWall.position.x, 23.6f), rightWall.position.y, rightWall.position.z);
 
     }
 }

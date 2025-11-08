@@ -449,9 +449,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   LevelChoice: {fileID: 1549907037}
-  level1Button: {fileID: 0}
-  level2Button: {fileID: 0}
-  level3Button: {fileID: 0}
+  level1Button: {fileID: 1050645832}
+  level2Button: {fileID: 1538885042}
+  level3Button: {fileID: 1682769960}
 --- !u!1 &404355343
 GameObject:
   m_ObjectHideFlags: 0
@@ -588,8 +588,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -23.5, y: -367}
-  m_SizeDelta: {x: 138.75, y: 25.5}
+  m_AnchoredPosition: {x: -18, y: -367}
+  m_SizeDelta: {x: 141.5, y: 25.5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &453001363
 MonoBehaviour:
@@ -764,8 +764,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -12.5, y: -169.5}
-  m_SizeDelta: {x: 138.25, y: 24.25}
+  m_AnchoredPosition: {x: -7, y: -169.5}
+  m_SizeDelta: {x: 141, y: 24.25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &673682016
 MonoBehaviour:
@@ -1027,8 +1027,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -7.000122, y: 0}
-  m_SizeDelta: {x: 1732, y: 1080}
+  m_AnchoredPosition: {x: 11.999939, y: 5.5}
+  m_SizeDelta: {x: 1770, y: 1091}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1222281158
 MonoBehaviour:

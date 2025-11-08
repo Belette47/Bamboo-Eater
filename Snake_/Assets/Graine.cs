@@ -30,6 +30,11 @@ public class Graine : MonoBehaviour
             Respawn();
         }
 
+        if (other.CompareTag("Bambou"))
+        {
+            Respawn();
+        }
+
         if (other.GetComponent<SnakeCorps>())
         {
             Respawn();

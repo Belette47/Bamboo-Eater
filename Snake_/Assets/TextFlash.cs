@@ -17,11 +17,11 @@ public class TexteObjectif : MonoBehaviour
                 StartCoroutine(Clignot());
                 break;
             case 2:
-                texte.text = "Mangez 20 bambous !";
+                texte.text = "Mangez 15 bambous !";
                 StartCoroutine(Clignot());
                 break;
             case 3:
-                texte.text = "Mangez 30 bambous !";
+                texte.text = "Mangez 20 bambous !";
                 StartCoroutine(Clignot());
                 break;
         }
